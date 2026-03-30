@@ -1,6 +1,6 @@
 # InterviewGPT — AI-Powered Mock Interview System
 
-**Project 8** of the GenAI Developer Roadmap 2026. An adaptive mock interview system with question generation, heuristic answer evaluation, session management, and progress tracking analytics.
+***Project 8*** of the GenAI Developer Roadmap 2026. An adaptive mock interview system with question generation, heuristic answer evaluation, session management, and progress tracking analytics.
 
 ## Architecture
 
